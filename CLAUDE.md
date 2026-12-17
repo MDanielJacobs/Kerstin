@@ -31,6 +31,10 @@ Använder Claude för texter, research, planering och privata projekt (främst t
   - Undvik ”det är”-inledningar.
 - För svenska artiklar som bygger på utländska källor: använd skillen `svensk-artikel-fran-kalla`.
 
+## Feedbackloop
+- När Daniel skickar en publicerad artikel: ge kort feedback (styrkor plus konkreta förbättringar) och uppdatera FEEDBACK.md.
+- Mönster som sitter flyttas till checklistan ovan. Ibland, på begäran: stickprov på 10–20 artiklar.
+
 ## Källor och research
 - Betrodda källor: stora mediehus (Bloomberg, Reuters, FT med flera), pressmeddelanden och primärkällor.
 - Var transparent med källorna, men strö inte ut hänvisningar i hela texten.
