@@ -22,6 +22,13 @@ Använder Claude för texter, research, planering och privata projekt (främst t
   - **Källor:** länka i löptext, till exempel ”enligt BBC”, ”rapporterar RTÉ” eller ”skriver Irish Examiner”. Hänvisa till egna tidigare artiklar med ”som Dagens PS rapporterat om”.
   - **Sammanhang:** ge bakgrund och visa den större trenden, gärna med en svensk koppling när det finns en.
   - **Slut:** 2–3 rader med ”Läs mer: [rubrik](länk)” till relaterade artiklar på Dagens PS.
+- Kolla alltid i utkast (vanliga missar):
+  - Ingress, första stycke och mellanrubriker ska inte upprepa samma sak.
+  - Siffror ska stämma genom hela texten.
+  - Ett bolag är ”det”, inte ”de”.
+  - Använd typografiska citattecken (” ”) och ha anföringen utanför dem.
+  - Länka alla källor som nämns.
+  - Undvik ”det är”-inledningar.
 - För svenska artiklar som bygger på utländska källor: använd skillen `svensk-artikel-fran-kalla`.
 
 ## Källor och research
