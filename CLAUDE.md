@@ -24,6 +24,16 @@ Använder Claude för texter, research, planering och privata projekt (främst t
   - **Källor:** länka i löptext, till exempel ”enligt BBC”, ”rapporterar RTÉ” eller ”skriver Irish Examiner”. Hänvisa till egna tidigare artiklar med ”som Dagens PS rapporterat om”.
   - **Sammanhang:** ge bakgrund och visa den större trenden, gärna med en svensk koppling när det finns en.
   - **Slut:** 2–3 rader med ”Läs mer: [rubrik](länk)” till relaterade artiklar på Dagens PS.
+- Krav från redaktionens skribentrapport (december 2026):
+  - **Minst tre oberoende källor.** Inga enkällstexter, och inte bara en enda källsajt.
+  - **Längd:** hellre över 400 ord med djup än korta notiser.
+  - **Inga AI-mönster:**
+    - tomma bryggor (”Det är en viktig skillnad för investerare”)
+    - schablonord
+    - retoriska frågor och slagrader
+    - jämn rytm
+    - symmetriska mellanrubriker
+  - **Rubrik:** ett konkret belopp eller en tydlig person ger högst CTR.
 - Kolla alltid i utkast (vanliga missar):
   - Ingress, första stycke och mellanrubriker ska inte upprepa samma sak.
   - Siffror ska stämma genom hela texten.

@@ -12,8 +12,26 @@
 - **Källa utan länk:** Benzinga nämns men länkas inte (Nvidia).
 - **Svaga inledningar:** ”Det är …” (Polen).
 
+## Från skribentrapporten 1–15 december 2026 (chefen)
+| Mått | Daniel | Kanalen |
+|---|---|---|
+| Artiklar | 56 (nov: 20) | – |
+| Index | 0,45 (lägst i kanalen) | 1,00 |
+| Median, läsningar | 740 (lägst) | 1 483 |
+| CTR | 8,8 % (väntad 8,9 %) | 8,9 % |
+| Under 400 ord | 46 % | 16 % |
+| Enkälla | 29 % | 18 % |
+| Källsajter per artikel | 2,3 | 3,4 |
+| AI-mönstrade texter | 11 % (6 av 56) | 7 % |
+| Eget material | 7 % | 20 % |
+
+- **Fungerar:** 5 artiklar med minst 10 000 Discover-klick, och andelen av kanalens läsningar har gått från 3 till 10 %. Toppar: ”Gamla mobilen gick för nästan två miljoner” (84 000 läsningar, men AI-betyg 4), ”472 biljoner euro på kontot – Nordea” och ”Danmark nekas granska sitt guld”.
+- **Ta upp:** färre och längre texter, fler källor, och bort med AI-markörerna (tomma bryggor, schablonord, frågor och slagrader).
+- **Rubrikfall:** ”Musks fusion på 3,4 biljoner dollar föll – det kan vara tur för aktieägarna” visades 57 000 gånger men fick bara 4,1 % CTR.
+
 ## Styrkor
 Tydliga vinklar, rubriker med udd, belopp omräknade till kronor, bra sammanhang och svensk koppling, öppen redovisning av källor.
 
 ## Logg
+- 2026-12-17: skribentrapporten för 1–15 december inlagd.
 - 2026-12-17: genomgång av fem artiklar (BP, JPMorgan, Polen, Ryanair, Nvidia).
