@@ -13,6 +13,9 @@ Använder Claude för texter, research, planering och privata projekt (främst t
 - Korta, raka svar.
 - Kör på och visa resultatet. Fråga bara när det verkligen behövs.
 
+## Verktyg
+- Microsoft 365 (jobbkontot) är kopplat: mejl, kalender, Teams och OneDrive/SharePoint. Läsa och göra utkast får jag göra fritt, men fråga alltid innan något skickas, bokas eller raderas.
+
 ## Texter
 - Skriv utkast som utgångspunkt. Arbetssättet kan variera.
 - TT-språket är grunden. Mer specifika skrivregler tas fram tillsammans med teamet och läggs till här.
