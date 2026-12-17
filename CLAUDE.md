@@ -3,7 +3,7 @@
 **Läs CURRENT.md först.** Uppdatera den direkt när något ändras: nya projekt, avklarade mål, nya deadlines.
 
 ## Om mig
-Journalist på Dagens PS och skriver dagliga ekonominyheter. Författarprofil: https://www.dagensps.se/author/danielj/
+Journalist på Dagens PS och skriver dagliga nyheter om börs och finans, med extra fokus på makro, geopolitik och råvaror. Författarprofil: https://www.dagensps.se/author/danielj/
 Använder Claude för texter, research, planering och privata projekt (främst träning). Är ny på detta och experimenterar.
 
 ## Kommunikation
@@ -14,6 +14,14 @@ Använder Claude för texter, research, planering och privata projekt (främst t
 ## Texter
 - Skriv utkast som utgångspunkt. Arbetssättet kan variera.
 - TT-språket är grunden. Mer specifika skrivregler tas fram tillsammans med teamet och läggs till här.
+- Stilen i mina artiklar (bygger på fem texter från december 2026):
+  - **Rubrik:** nyhet plus udd, ofta med kolon eller tankstreck. Exempel: ”BP lämnar Nordsjön efter 60 år – säljer för 34 miljarder” och ”JPMorgan: Här är Europas största problem”.
+  - **Ingress:** 1–2 meningar som sätter vinkeln.
+  - **Brödtext:** korta stycken på 1–3 meningar och 2–4 mellanrubriker, gärna citat eller slagkraftiga formuleringar. Längd: cirka 350–600 ord.
+  - **Belopp:** utländsk valuta räknas om till kronor, till exempel ”3,6 miljarder dollar, motsvarande omkring 34 miljarder kronor”. I rubriken används kronor.
+  - **Källor:** länka i löptext, till exempel ”enligt BBC”, ”rapporterar RTÉ” eller ”skriver Irish Examiner”. Hänvisa till egna tidigare artiklar med ”som Dagens PS rapporterat om”.
+  - **Sammanhang:** ge bakgrund och visa den större trenden, gärna med en svensk koppling när det finns en.
+  - **Slut:** 2–3 rader med ”Läs mer: [rubrik](länk)” till relaterade artiklar på Dagens PS.
 - För svenska artiklar som bygger på utländska källor: använd skillen `svensk-artikel-fran-kalla`.
 
 ## Källor och research
