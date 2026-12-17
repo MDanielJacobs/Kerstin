@@ -2,6 +2,8 @@
 
 **Läs CURRENT.md först.** Uppdatera den direkt när något ändras: nya projekt, avklarade mål, nya deadlines.
 
+Ändringar i CLAUDE.md, CURRENT.md och FEEDBACK.md förs alltid in i `main` (pusha dit), så att nästa chatt ser dem.
+
 ## Om mig
 Journalist på Dagens PS och skriver dagliga nyheter om börs och finans, med extra fokus på makro, geopolitik och råvaror. Författarprofil: https://www.dagensps.se/author/danielj/
 Använder Claude för texter, research, planering och privata projekt (främst träning). Är ny på detta och experimenterar.
