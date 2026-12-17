@@ -15,7 +15,7 @@
 ## Från skribentrapporten 1–15 december 2026 (chefen)
 | Mått | Daniel | Kanalen |
 |---|---|---|
-| Artiklar | 56 (nov: 20) | – |
+| Artiklar | 56 | – |
 | Index | 0,45 (lägst i kanalen) | 1,00 |
 | Median, läsningar | 740 (lägst) | 1 483 |
 | CTR | 8,8 % (väntad 8,9 %) | 8,9 % |
@@ -25,7 +25,8 @@
 | AI-mönstrade texter | 11 % (6 av 56) | 7 % |
 | Eget material | 7 % | 20 % |
 
-- **Fungerar:** 5 artiklar med minst 10 000 Discover-klick, och andelen av kanalens läsningar har gått från 3 till 10 %. Toppar: ”Gamla mobilen gick för nästan två miljoner” (84 000 läsningar, men AI-betyg 4), ”472 biljoner euro på kontot – Nordea” och ”Danmark nekas granska sitt guld”.
+- **Obs:** Daniel var bortrest halva november, så jämförelser med november gäller inte. Jämför med kanalen och med kommande rapporter.
+- **Fungerar:** 5 artiklar med minst 10 000 Discover-klick, och han står för 10 % av kanalens läsningar. Toppar: ”Gamla mobilen gick för nästan två miljoner” (84 000 läsningar, men AI-betyg 4), ”472 biljoner euro på kontot – Nordea” och ”Danmark nekas granska sitt guld”.
 - **Ta upp:** färre och längre texter, fler källor, och bort med AI-markörerna (tomma bryggor, schablonord, frågor och slagrader).
 - **Rubrikfall:** ”Musks fusion på 3,4 biljoner dollar föll – det kan vara tur för aktieägarna” visades 57 000 gånger men fick bara 4,1 % CTR.
 
