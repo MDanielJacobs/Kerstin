@@ -10,9 +10,12 @@
 - **Okonsekventa citattecken:** raka (") och typografiska (”) blandas (Ryanair-rubriken).
 - **Felaktig beskrivning av källa:** RTÉ kallas nyhetsbyrå men är public service-bolag (Ryanair).
 - **Källa utan länk:** Benzinga nämns men länkas inte (Nvidia).
-- **Svaga inledningar:** ”Det är …” (Polen).
+- **Svaga inledningar:** ”Det är …” (Polen, krypto 2026-12-18).
 - **”Inte X utan Y”:** låter som översatt engelska och läses som AI-mönster (Daniels egen notering, kryptostölder 2026-12).
-- **För få citat:** nyhetstexter behöver fler citat (Daniels egen notering, 2026-12).
+- **För få citat:** nyhetstexter behöver fler citat (Daniels egen notering, 2026-12). _Klart bättre 18/12: sex namngivna citat i S&P-texten. Kryptotexten lutar för tungt på en person (fyra citat från Riss)._
+- **Ingress som lovar något texten inte levererar:** ”via en ingenjörs laptop” förklaras aldrig (krypto, 2026-12-18).
+- **Upprepning av mellanrubrik:** ”Största stölden någonsin” följs direkt av ”Det är den största kryptostölden någonsin” (krypto). Samma fakta två gånger: ”Nordkorea förnekar inblandning” och ”Pyongyang förnekar all inblandning”.
+- **Saknad svensk koppling:** S&P-texten har ingen (t.ex. svenska bankers börsprognoser eller Stockholmsbörsen 2026).
 
 ## Från skribentrapporten 1–15 december 2026 (chefen)
 | Mått | Daniel | Kanalen |
@@ -36,6 +39,7 @@
 Tydliga vinklar, rubriker med udd, belopp omräknade till kronor, bra sammanhang och svensk koppling, öppen redovisning av källor.
 
 ## Logg
+- 2026-12-18: genomgång av två texter gjorda med Kerstin (S&P 500-prognoser, kryptostölder). Båda klarar källkravet (5–7 källor) och längden (cirka 450 och 650 ord). Citaten har lyft. Kvar: ingresslöfte, ”det är”, upprepningar, ett stavfel (”har var”).
 - 2026-12-18: regler om citat och ”inte X utan Y” införda i CLAUDE.md.
 - 2026-12-17: skribentrapporten för 1–15 december inlagd.
 - 2026-12-17: genomgång av fem artiklar (BP, JPMorgan, Polen, Ryanair, Nvidia).
