@@ -57,5 +57,6 @@ Använder Claude för texter, research, planering och privata projekt (främst t
 - Var transparent med källorna, men strö inte ut hänvisningar i hela texten.
 - Citat ska nästan alltid ha källa, med länk på mediets namn:
   > ”Citat”, säger Namn, titel, [till Medium](https://länk).
+- Följer citatet direkt på en länk till samma källa behövs ingen ny länk (”säger han till CNBC” räcker).
 - Markera tydligt sådant som är osäkert eller obekräftat.
 - Om en källänk inte går att öppna (robotspärr, betalvägg, inloggning): säg det direkt och tidigt, med länken, så att Daniel kan skicka texten som PDF eller klistra in den. Fyll inte i luckan med sökresultat utan att flagga det.
