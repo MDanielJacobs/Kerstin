@@ -11,6 +11,8 @@
 - **Felaktig beskrivning av källa:** RTÉ kallas nyhetsbyrå men är public service-bolag (Ryanair).
 - **Källa utan länk:** Benzinga nämns men länkas inte (Nvidia).
 - **Svaga inledningar:** ”Det är …” (Polen).
+- **”Inte X utan Y”:** låter som översatt engelska och läses som AI-mönster (Daniels egen notering, kryptostölder 2026-12).
+- **För få citat:** nyhetstexter behöver fler citat (Daniels egen notering, 2026-12).
 
 ## Från skribentrapporten 1–15 december 2026 (chefen)
 | Mått | Daniel | Kanalen |
@@ -34,5 +36,6 @@
 Tydliga vinklar, rubriker med udd, belopp omräknade till kronor, bra sammanhang och svensk koppling, öppen redovisning av källor.
 
 ## Logg
+- 2026-12-18: regler om citat och ”inte X utan Y” införda i CLAUDE.md.
 - 2026-12-17: skribentrapporten för 1–15 december inlagd.
 - 2026-12-17: genomgång av fem artiklar (BP, JPMorgan, Polen, Ryanair, Nvidia).
