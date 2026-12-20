@@ -38,7 +38,7 @@ Använder Claude för texter, research, planering och privata projekt (främst t
     - jämn rytm
     - symmetriska mellanrubriker
     - ”inte X utan Y”-konstruktioner (svengelska efter ”not X but Y”). Säg det positiva direkt.
-  - **Rubrik:** ett konkret belopp eller en tydlig person ger högst CTR.
+  - **Rubrik:** ett konkret belopp eller en tydlig person ger högst CTR. Håll rubriken till högst cirka 60 tecken, så att den inte kapas på sajten och hos Google (Daniel 2026-12-20).
 - Kolla alltid i utkast (vanliga missar):
   - Ingress, första stycke och mellanrubriker ska inte upprepa samma sak.
   - Siffror ska stämma genom hela texten.
