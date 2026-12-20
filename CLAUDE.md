@@ -22,7 +22,7 @@ Använder Claude för texter, research, planering och privata projekt (främst t
 - Stilen i mina artiklar (bygger på fem texter från december 2026):
   - **Rubrik:** nyhet plus udd, ofta med kolon eller tankstreck. Exempel: ”BP lämnar Nordsjön efter 60 år – säljer för 34 miljarder” och ”JPMorgan: Här är Europas största problem”.
   - **Ingress:** 1–2 meningar som sätter vinkeln.
-  - **Brödtext:** korta stycken på 1–3 meningar och 2–4 mellanrubriker, gärna citat eller slagkraftiga formuleringar. Längd: cirka 350–600 ord.
+  - **Brödtext:** korta stycken på 1–3 meningar och 2–4 mellanrubriker (formaterade som H2), gärna citat eller slagkraftiga formuleringar. Längd: cirka 350–600 ord.
   - **Belopp:** utländsk valuta räknas om till kronor, till exempel ”3,6 miljarder dollar, motsvarande omkring 34 miljarder kronor”. I rubriken används kronor.
   - **Citat:** nyhetstexter ska ha ordentligt med citat, gärna två eller fler från namngivna personer. Leta aktivt efter citat i researchen och prioritera dem.
   - **Källor:** länka i löptext, till exempel ”enligt BBC”, ”rapporterar RTÉ” eller ”skriver Irish Examiner”. Hänvisa till egna tidigare artiklar med ”som Dagens PS rapporterat om”.
