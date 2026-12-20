@@ -43,7 +43,7 @@ Använder Claude för texter, research, planering och privata projekt (främst t
   - Ingress, första stycke och mellanrubriker ska inte upprepa samma sak.
   - Siffror ska stämma genom hela texten.
   - Ett bolag är ”det”, inte ”de”.
-  - Använd typografiska citattecken (” ”) och ha anföringen utanför dem.
+  - Använd raka citattecken (" ") och ha anföringen utanför dem.
   - Länka alla källor som nämns.
   - Undvik ”det är”-inledningar.
 - För svenska artiklar som bygger på utländska källor: använd skillen `svensk-artikel-fran-kalla`.
@@ -56,7 +56,7 @@ Använder Claude för texter, research, planering och privata projekt (främst t
 - Betrodda källor: stora mediehus (Bloomberg, Reuters, FT med flera), pressmeddelanden och primärkällor.
 - Var transparent med källorna, men strö inte ut hänvisningar i hela texten.
 - Citat ska nästan alltid ha källa, med länk på mediets namn:
-  > ”Citat”, säger Namn, titel, [till Medium](https://länk).
+  > "Citat", säger Namn, titel, [till Medium](https://länk).
 - Följer citatet direkt på en länk till samma källa behövs ingen ny länk (”säger han till CNBC” räcker).
 - Länka originalkällan, till exempel reuters.com eller bloomberg.com, när den går att hitta, hellre än en sajt som återpublicerar texten (Khaleej Times, Yahoo, BNN m.fl.). Originallänken kan hittas via byråns eget inlägg på X. Om originalet spärrar robotar: ge länken ändå och säg att innehållet är kontrollerat via en återpublicering.
 - TT-texter: kolla först om texten är publicerad på dagensps.se och länka i så fall dit. Annars en annan sajt som publicerar TT (t.ex. TV4, SvD), med ”rapporterar TT”.
