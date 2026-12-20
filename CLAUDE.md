@@ -46,6 +46,7 @@ Använder Claude för texter, research, planering och privata projekt (främst t
   - Använd raka citattecken (" ") och ha anföringen utanför dem.
   - Länka alla källor som nämns.
   - Undvik ”det är”-inledningar.
+  - Personnamn fetas första gången de förekommer i brödtexten (Dagens PS-regel).
 - För svenska artiklar som bygger på utländska källor: använd skillen `svensk-artikel-fran-kalla`.
 
 ## Feedbackloop
