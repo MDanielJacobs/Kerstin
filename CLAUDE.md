@@ -27,7 +27,7 @@ Använder Claude för texter, research, planering och privata projekt (främst t
   - **Citat:** nyhetstexter ska ha ordentligt med citat, gärna två eller fler från namngivna personer. Leta aktivt efter citat i researchen och prioritera dem.
   - **Källor:** länka i löptext, till exempel ”enligt BBC”, ”rapporterar RTÉ” eller ”skriver Irish Examiner”. Hänvisa till egna tidigare artiklar med ”som Dagens PS rapporterat om”.
   - **Sammanhang:** ge bakgrund och visa den större trenden, gärna med en svensk koppling när det finns en.
-  - **Slut:** 2–3 rader med ”Läs mer: [rubrik](länk)” till relaterade artiklar på Dagens PS. Sök alltid fram riktiga artiklar på dagensps.se (gärna nya och på samma tema), kontrollera att länken fungerar och använd den exakta rubriken. Inga platshållare.
+  - **Slut:** 2–3 rader med ”**Läs mer:** [rubrik](länk)” (”Läs mer:” fetat) till relaterade artiklar på Dagens PS. Sök alltid fram riktiga artiklar på dagensps.se (gärna nya och på samma tema), kontrollera att länken fungerar och använd den exakta rubriken. Inga platshållare.
 - Krav från redaktionens skribentrapport (december 2026):
   - **Minst tre oberoende källor.** Inga enkällstexter, och inte bara en enda källsajt.
   - **Längd:** hellre över 400 ord med djup än korta notiser.
@@ -47,6 +47,7 @@ Använder Claude för texter, research, planering och privata projekt (främst t
   - Länka alla källor som nämns.
   - Undvik ”det är”-inledningar.
   - Personnamn fetas första gången de förekommer i brödtexten (Dagens PS-regel).
+  - Förklara tidigt utländska platser, bolag och anläggningar som svenska läsare inte känner till (Daniel 2026-12-21).
 - För svenska artiklar som bygger på utländska källor: använd skillen `svensk-artikel-fran-kalla`.
 
 ## Feedbackloop
